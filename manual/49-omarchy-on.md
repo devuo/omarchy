@@ -2,7 +2,7 @@
 
 ### Apple Silicon Macs
 
-Omarchy for Apple Silicon runs on M1, M2 and M3 Macs and installs next to macOS. See [Omarchy for Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon) in the Mac support chapter.
+Omarchy for Apple Silicon runs on M1, M2 and M3 Macs and the MacBook Neo, and installs next to macOS. See [Omarchy for Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon) in the Mac support chapter.
 
 ### Try Omarchy on a Mac
 

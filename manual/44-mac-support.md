@@ -18,7 +18,7 @@ It runs on these Macs:
 | iMac | M1, M3 |
 | Mac Pro | M2 Ultra |
 
-M4 and newer Macs aren't supported yet. M4 support is in testing on the edge channel and comes next. The installer checks your Mac before it changes anything.
+M4 and newer Macs aren't supported yet, and neither is the M3 Ultra Mac Studio. M4 support is in development and comes next, on the edge channel first. The installer checks your Mac before it changes anything.
 
 On any Apple Silicon Mac, including M4 and newer, you can run Omarchy in a virtual machine with [Try Omarchy](https://github.com/omacom/try-omarchy).
 
